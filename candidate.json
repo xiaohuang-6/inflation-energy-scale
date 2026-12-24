@@ -1,0 +1,51 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-000114",
+  "title": "Energy scale of inflation from primordial gravitational waves",
+  "status": "partially_resolved",
+  "contribution_type": "exact_slow_roll_energy_scale_variance_inflation_clipping_bias_and_2048_row_archive_audit",
+  "arithmetic": "pure_python3_stdlib_zero_external_dependencies",
+  "analytic_results": {
+    "energy_scale_r0.01_As_2.1e-9_gev": 1.022625e16,
+    "bk18_r0.036_upper_bound_gev": 1.408614e16,
+    "proxy_prefactor_1.06e16_implied_As": 2.424251e-9,
+    "exact_null_clipping_constant": "2^(-7/8) * Gamma(5/8) / sqrt(pi) = 0.4412960867",
+    "high_snr_jensen_leading_term": "-3/32 * (sigma_true / r_in)^2",
+    "peak_variance_inflation_t0_y0_x1": 26.8426,
+    "true_r_detected": false,
+    "observational_delensing_performed": false
+  },
+  "results_audit": {
+    "files": [
+      "results_0.json.gz",
+      "results_1.json.gz",
+      "results_2.json.gz",
+      "results_3.json.gz"
+    ],
+    "rows_verified": 2048,
+    "realizations_verified": 2097152,
+    "cauchy_schwarz_and_moment_errors": 0,
+    "sigma_F_max_rel_err": 3.732e-14,
+    "max_abs_z_mean": 3.457,
+    "max_abs_z_var_vs_exact_true": 3.345,
+    "empirical_var_inflation_range": [0.8618, 25.555],
+    "null_clip_rel_err_median_max": [0.0232, 0.0877],
+    "high_snr_jensen_max_rel_err": 1.0832e-3,
+    "unused_noise_duplicate_pairs_exact_sigma": 1024,
+    "unused_noise_duplicate_pairs_total": 1024
+  },
+  "verification": {
+    "command": "bash verify.sh",
+    "check_output_sha256": "6f4bad74cb9050a10580307b6269322169591e1fcc2a07c0d6f279248dc31a90",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/astro-ph/9609169",
+    "https://arxiv.org/abs/astro-ph/9609132",
+    "https://arxiv.org/abs/0811.3919",
+    "https://arxiv.org/abs/2110.00483",
+    "https://arxiv.org/abs/2211.09978"
+  ]
+}

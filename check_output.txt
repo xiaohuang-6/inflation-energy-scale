@@ -1,0 +1,20 @@
+PC-000114 VERIFICATION SUMMARY
+manifest_artifacts_verified: 6/6
+analytic_v_r0.01_gev: 1.022625e+16
+analytic_v_bk18_r0.036_gev: 1.408614e+16
+proxy_1.06e16_implied_As: 2.424251e-09
+null_clip_constant: 0.4412960867
+peak_variance_inflation_t0_y0_x1: 26.8426x
+rows_verified: 2048
+realizations_verified: 2097152
+cs_and_moment_errors: 0
+sigma_F_max_rel_err: 3.732e-14
+max_abs_z_mean: 3.457
+max_abs_z_var_vs_exact_true: 3.345
+var_sample_over_sigma_F2_range: [0.8618, 25.5550]
+null_clip_rel_err_median_max: [0.0232, 0.0877]
+high_snr_jensen_max_rel_err: 1.0832e-03
+dup_noise_sigma_exact: 1024/1024
+dup_noise_mean_within_5sig_true: 1024/1024
+tamper_tests_rejected: 12/12
+status: PASS
